@@ -6,7 +6,7 @@ st.title("AI_Interview_Assistant")
 st.caption("Created by Navaneetha Krishnan K")
 role= st.selection("Job Rolo",
                    ["python","Developeder","Data Analyst","Full Stack Developed"])
-key=st.secrets("GROQ_API_KEY")
+key=st.secrets["GROQ_API_KEY"]
 client=Groq(api_key =key)
 prompt="Genrate 5 interview questions for the role of" + role
 
